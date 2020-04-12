@@ -8,7 +8,7 @@ Welcome to the DroidSpeech2.0 wiki!
 
 * [Recognition Progress View](https://github.com/vikramezhil/DroidSpeech2.0/wiki/3.-Progress-View)
 
-* [Localizations](https://github.com/vikramezhil/DroidSpeech2.0/wiki/4.-Localizations)
+* [Localisations](https://github.com/vikramezhil/DroidSpeech2.0/wiki/4.-Localisations)
 
 * [Example](https://github.com/vikramezhil/DroidSpeech2.0/wiki/5.-Example)
 

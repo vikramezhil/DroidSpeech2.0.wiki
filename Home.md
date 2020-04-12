@@ -4,7 +4,7 @@ Welcome to the DroidSpeech2.0 wiki!
 
 * [Getting Started](https://github.com/vikramezhil/DroidSpeech2.0/wiki/1.-Getting-Started)
 
-* [Progress View & Mic Permissions](https://github.com/vikramezhil/DroidSpeech2.0/wiki/2.-Progress-View-&-Permissions)
+* [Progress View & Permissions](https://github.com/vikramezhil/DroidSpeech2.0/wiki/2.-Progress-View-&-Permissions)
 
 * [Localisations](https://github.com/vikramezhil/DroidSpeech2.0/wiki/4.-Localisations)
 

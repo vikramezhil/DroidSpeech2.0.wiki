@@ -1,4 +1,4 @@
-Welcome to the DroidSpeech2.0 wiki!
+Welcome to the DroidSpeech2.0 wiki
 
 ### Documentation Chapters
 

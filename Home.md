@@ -9,3 +9,5 @@ Welcome to the DroidSpeech2.0 wiki!
 * [Localisations](https://github.com/vikramezhil/DroidSpeech2.0/wiki/3.-Localisations)
 
 * [Example](https://github.com/vikramezhil/DroidSpeech2.0/blob/master/DroidKotSpeech/app/src/main/java/github/com/vikramezhil/droidkotspeechexample/MainActivity.kt)
+
+* [Javadoc](https://htmlpreview.github.io/?https://github.com/vikramezhil/DroidSpeech2.0/blob/master/javadoc/dks/index.html)
